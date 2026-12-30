@@ -1,0 +1,17 @@
+{
+  "available": true,
+  "channel": "stable",
+  "tag": "v1.0.6",
+  "versionName": "1.0.6",
+  "versionCode": 7,
+  "minSupportedVersionCode": 7,
+  "sha256": "5174b0a3090bcc6b3c37690afa1be0d694823edec1f3db0ad3aa44c582fd5f75",
+  "fileSize": 22187023,
+  "releaseNotes": "- فتح الوحدة الأولى من الفصل الأول في كل مادة مجاناً بالكامل (الشرح والأسئلة واختبار الوحدة).\n- إصلاح نظام التحديث التلقائي والتثبيت المباشر داخل التطبيق.\n- إذا تعذّر التحميل داخل النسخة القديمة، حمّل التحديث مباشرة من الموقع: al-azher.web.app",
+  "forceUpdate": true,
+  "publishedAt": "2026-12-30T12:18:12.877Z",
+  "downloadUrl": "https://github.com/Takashi-Studio/al-azher-releases/releases/download/v1.0.6/alazher-v1.0.6.apk",
+  "compatDownloadUrl": "https://github.com/Takashi-Studio/al-azher-releases/releases/download/v1.0.6/alazher-v1.0.6-compat.apk",
+  "localDownloadUrl": "https://takashi-studio.github.io/al-azher-releases/downloads/alazher-v1.0.6.apk",
+  "localCompatDownloadUrl": "https://takashi-studio.github.io/al-azher-releases/downloads/alazher-v1.0.6-compat.apk"
+}
